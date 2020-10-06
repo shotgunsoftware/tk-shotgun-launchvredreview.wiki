@@ -5,4 +5,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v1.0.0
 
-* Initial Release
+Initial Release of tk-shotgun-launchvredreview
+
+* Easy access to reviewing your VRED data using the lightweight VRED Presenter application.
+* The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action.
