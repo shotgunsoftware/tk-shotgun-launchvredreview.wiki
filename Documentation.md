@@ -3,7 +3,7 @@ This Shotgun app gives you quick access to reviewing a VRED scene with VRED Pres
 # Requirements
 
 To use the "Review with VRED" feature set, you must have the following:
-* Using a Shotgun Toolkit Configuration (insert link) with a tk-vred version of v2.0.7. 
+* Using a Shotgun Toolkit Configuration with a [tk-vred](https://github.com/shotgunsoftware/tk-vred) version of at least v2.0.7. 
 * VRED Presenter 2021.2 or later, (or VRED Pro 2021.2 which includes VRED Presenter)
 * Shotgun Desktop or Shotgun Create installed and signed in
 
