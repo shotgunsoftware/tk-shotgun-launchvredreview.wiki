@@ -11,18 +11,18 @@ To use the "Review with VRED" feature set, you must have the following:
 
 # How to Use:
 
-The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action. You will only see these Toolkit Actions if you are using Shotgun integrations. This can be done by installing and using Shotgun Desktop or Shotgun Create. 
+The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action. You will only see these Toolkit Actions if you are using Shotgun integrations. To use the basic integrations, all you need to do is install Shotgun Desktop or Shotgun Create. The links to these installations can be found in your Shotgun site under "Apps".
 
 ![tk-shotgun-launchvred-action-item](https://user-images.githubusercontent.com/17154745/97739012-953ae600-1ab5-11eb-9cad-b9ddd6b4efa7.gif)
 
-This allows you to launch a Version (Visual representation of a scene) using VRED Presenter to easily view and add notes.
+Launching a Version (Visual representation of a scene) from Shotgun will open your scene using the simple, easy to use version of VRED Presenter.
 
 ![tk-shotgun-launchvred-launch-vred](https://user-images.githubusercontent.com/17154745/97739538-56596000-1ab6-11eb-912b-c8e944b757d3.gif)
 
 
-If you don't have VRED presenter installed on this computer you will see an error like this:
+If you don't have VRED presenter installed on this computer you will see an error like this.
 
-_{show error for missing VRED Presenter}_
+<img width="747" alt="VRED Presenter Missing Dialog" src="https://user-images.githubusercontent.com/17154745/97744998-902e6480-1abe-11eb-83ed-fcceaf138902.png">
 
 Once your version opens, you can use the Shotgun panel to capture notes of the scene. 
 
