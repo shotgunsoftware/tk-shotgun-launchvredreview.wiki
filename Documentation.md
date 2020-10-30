@@ -11,7 +11,7 @@ To use the "Review with VRED" feature set, you must have the following:
 
 # How to Use:
 
-The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action.
+The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action. You will only see these Toolkit Actions if you are using Shotgun integrations. This can be done by installing and using Shotgun Desktop or Shotgun Create. 
 
 ![tk-shotgun-launchvred-action-item](https://user-images.githubusercontent.com/17154745/97739012-953ae600-1ab5-11eb-9cad-b9ddd6b4efa7.gif)
 
