@@ -15,7 +15,7 @@ The "Review with VRED" feature is found on your Shotgun Version page as a Toolki
 
 ![tk-shotgun-launchvred-action-item](https://user-images.githubusercontent.com/17154745/97739012-953ae600-1ab5-11eb-9cad-b9ddd6b4efa7.gif)
 
-Launching a Version (Visual representation of a scene) from Shotgun will open your scene using the simple, easy to use version of VRED Presenter.
+Launching a Version (Visual representation of a scene) from Shotgun will open your scene using the simplified VRED tool VRED Presenter.
 
 ![tk-shotgun-launchvred-launch-vred](https://user-images.githubusercontent.com/17154745/97739538-56596000-1ab6-11eb-912b-c8e944b757d3.gif)
 
