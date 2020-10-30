@@ -21,7 +21,7 @@ Launching a Version (Visual representation of a scene) from Shotgun will open yo
 ![tk-shotgun-launchvred-launch-vred](https://user-images.githubusercontent.com/17154745/97739538-56596000-1ab6-11eb-912b-c8e944b757d3.gif)
 
 
-Once your version opens, you can use the Shotgun panel to capture notes of the scene. All your notes are tracked in Shotgun making it easy to follow up and make sure all the work.
+Once your Version opens, you can use the Shotgun panel to capture notes from your VRED scene. All your notes are tracked in Shotgun, making it easy to follow up on notes, and make sure all the work is addressed.
 <img width="671" alt="VRED Presenter Notes" src="https://user-images.githubusercontent.com/17154745/97749715-ece14d80-1ac5-11eb-9d00-66a0b9678dd1.PNG">
 
 
