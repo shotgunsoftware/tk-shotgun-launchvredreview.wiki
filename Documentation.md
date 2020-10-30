@@ -20,14 +20,15 @@ Launching a Version (Visual representation of a scene) from Shotgun will open yo
 ![tk-shotgun-launchvred-launch-vred](https://user-images.githubusercontent.com/17154745/97739538-56596000-1ab6-11eb-912b-c8e944b757d3.gif)
 
 
-If you don't have VRED presenter installed on this computer you will see an error like this.
-
-<img width="747" alt="VRED Presenter Missing Dialog" src="https://user-images.githubusercontent.com/17154745/97744998-902e6480-1abe-11eb-83ed-fcceaf138902.png">
-
-
 Once your version opens, you can use the Shotgun panel to capture notes of the scene. 
 
 All your notes are tracked in Shotgun making it easy to follow up and make sure all the work 
+
+
+If you don't have VRED presenter installed on this computer you will see an error like this. Shotgun looks at the windows registry to determine the VRED install location.
+
+<img width="747" alt="VRED Presenter Missing Dialog" src="https://user-images.githubusercontent.com/17154745/97744998-902e6480-1abe-11eb-83ed-fcceaf138902.png">
+
 
 # Troubleshooting
 Because Toolkit Actions use a desktop link to your web browser, its possible you will run into issues.
