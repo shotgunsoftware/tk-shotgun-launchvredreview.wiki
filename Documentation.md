@@ -1,4 +1,4 @@
-This Shotgun app gives you quick access to reviewing a VRED scene with VRED Presenter using Shotgun.
+This Shotgun app gives you quick access to reviewing a VRED scene with VRED Presenter from Shotgun.
 
 # Requirements
 
