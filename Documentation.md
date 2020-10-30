@@ -9,6 +9,7 @@ This Shotgun app gives you quick access to reviewing a VRED scene with VRED Pres
 * Shotgun Desktop or Shotgun Create installed and signed in
 
 
+
 # How to Use:
 
 The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action. You will only see these Toolkit Actions if you are using Shotgun integrations. To use the basic integrations, all you need to do is install Shotgun Desktop or Shotgun Create. The links to these installations can be found in your Shotgun site under "Apps".
