@@ -35,7 +35,7 @@ If you don't have VRED presenter installed on this computer you will see an erro
 Because Toolkit Actions use a desktop link to your web browser, its possible you will run into issues.
 
 ### Enabling the Menu
-If you see this image, that means your desktop toolkit environment is not running. Do you Shotgun Desktop or Shotgun Create? If not, start one of those apps and try reloading the page. 
+If you see this image, that means your desktop toolkit environment is not running. Do you have Shotgun Desktop or Shotgun Create open? If not, start one of those apps and try reloading the page. 
 
 <img width="420" alt="Enabling Actions" src="https://user-images.githubusercontent.com/17154745/97746552-df759480-1ac0-11eb-8e4b-ef5f4c11226b.png">
 
