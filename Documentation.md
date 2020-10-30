@@ -24,6 +24,22 @@ If you don't have VRED presenter installed on this computer you will see an erro
 
 <img width="747" alt="VRED Presenter Missing Dialog" src="https://user-images.githubusercontent.com/17154745/97744998-902e6480-1abe-11eb-83ed-fcceaf138902.png">
 
+
 Once your version opens, you can use the Shotgun panel to capture notes of the scene. 
 
 All your notes are tracked in Shotgun making it easy to follow up and make sure all the work 
+
+# Troubleshooting
+Because Toolkit Actions use a desktop link to your web browser, its possible you will run into issues.
+
+### Enabling the Menu
+If you see this image, that means your desktop toolkit environment is not running. Do you Shotgun Desktop or Shotgun Create? If not, start one of those apps and try reloading the page. 
+
+<img width="420" alt="Enabling Actions" src="https://user-images.githubusercontent.com/17154745/97746552-df759480-1ac0-11eb-8e4b-ef5f4c11226b.png">
+
+### Retrieving Actions
+If you see this image, that means Toolkit is still caching your menu items. The first time you try to use these may take longer then normal while the cache is generated. Once the items are cached once, they should re-appear much quicker.
+
+<img width="454" alt="Retreiving Actions" src="https://user-images.githubusercontent.com/17154745/97746549-dedcfe00-1ac0-11eb-8533-cb0b5d7a715a.png">
+
+
