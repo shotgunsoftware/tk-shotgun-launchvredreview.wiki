@@ -10,20 +10,20 @@ This Shotgun app gives you quick access to reviewing a VRED scene with VRED Pres
 
 
 
-# How to Use:
+# How to Use
 
-The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action. A Version in Shotgun is a visual representation, used specifically for review. You can create a [Version during the VRED Publish process in Shotgun].
+The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action. A Version in Shotgun is a visual representation, used specifically for review. You can create a [Version during the VRED Publish process in Shotgun](https://github.com/shotgunsoftware/tk-vred/wiki/Publishing#creating-a-version).
 
 You will only see these Toolkit Actions if you are using Shotgun integrations. To use the basic integrations, all you need to do is install Shotgun Desktop or Shotgun Create. The links to these installations can be found in your Shotgun site under "Apps".
 
-![tk-shotgun-launchvred-action-item](https://user-images.githubusercontent.com/17154745/97739012-953ae600-1ab5-11eb-9cad-b9ddd6b4efa7.gif)
+<img width="900" alt="tk-shotgun-launchvred-action-item" src="https://user-images.githubusercontent.com/17154745/97739012-953ae600-1ab5-11eb-9cad-b9ddd6b4efa7.gif">  
 
-Launching a Version (Visual representation of a scene) from Shotgun will open your scene using the simplified VRED tool VRED Presenter.
+Launching a Version from Shotgun will open your scene using the simplified VRED tool VRED Presenter.  
 
-![tk-shotgun-launchvred-launch-vred](https://user-images.githubusercontent.com/17154745/97739538-56596000-1ab6-11eb-912b-c8e944b757d3.gif)
+<img width="900" alt="tk-shotgun-launchvred-action-item" src="https://user-images.githubusercontent.com/17154745/97739538-56596000-1ab6-11eb-912b-c8e944b757d3.gif">
 
-
-Once your Version opens, you can use the Shotgun panel to capture notes from your VRED scene. All your notes are tracked in Shotgun, making it easy to follow up on notes, and make sure all the work is addressed.
+### Making Notes 
+Once your Version opens, you can use the Shotgun panel to capture notes from your VRED scene. All your notes are tracked in Shotgun, making it easy to follow up on notes, and make sure all the work is addressed.  
 <img width="671" alt="VRED Presenter Notes" src="https://user-images.githubusercontent.com/17154745/97749715-ece14d80-1ac5-11eb-9d00-66a0b9678dd1.PNG">
 
 
