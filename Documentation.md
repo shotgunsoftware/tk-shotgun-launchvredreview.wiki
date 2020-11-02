@@ -12,7 +12,9 @@ This Shotgun app gives you quick access to reviewing a VRED scene with VRED Pres
 
 # How to Use:
 
-The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action. You will only see these Toolkit Actions if you are using Shotgun integrations. To use the basic integrations, all you need to do is install Shotgun Desktop or Shotgun Create. The links to these installations can be found in your Shotgun site under "Apps".
+The "Review with VRED" feature is found on your Shotgun Version page as a Toolkit Action. A Version in Shotgun is a visual representation, used specifically for review. You can create a [Version during the VRED Publish process in Shotgun].
+
+You will only see these Toolkit Actions if you are using Shotgun integrations. To use the basic integrations, all you need to do is install Shotgun Desktop or Shotgun Create. The links to these installations can be found in your Shotgun site under "Apps".
 
 ![tk-shotgun-launchvred-action-item](https://user-images.githubusercontent.com/17154745/97739012-953ae600-1ab5-11eb-9cad-b9ddd6b4efa7.gif)
 
