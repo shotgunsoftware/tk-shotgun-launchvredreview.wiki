@@ -6,7 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.2.1
 **2024-Nov-19**
 
-The import for urllib has changed, removing the dependency on six and Python 2.
+- The import for urllib has changed, removing the dependency on six and Python 2.
+- Clean up deprecated Azure Pipelines flags.
 
 # v1.2.0
 **2024-Mar-26**
